@@ -31,7 +31,7 @@
     "@angular-devkit/build-angular": "^18.2.21",
     "@angular/cli": "^18.2.21",
     "@angular/compiler-cli": "^18.2.14",
-    "@types/jasmine": "~3.10.0",
+    "@types/jasmine": "~3.10.19",
     "@types/node": "^12.11.1",
     "jasmine-core": "~4.6.1",
     "karma": "~6.4.4",
